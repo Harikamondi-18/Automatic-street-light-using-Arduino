@@ -25,7 +25,7 @@ Street lights are often left ON during the day, which wastes electricity. This p
 ![Circuit](image_2026-12-06_185042298.png)
 
 ## Code
-The Arduino code is in `street_light.ino`.
+The Arduino code is in (street_light.ino)
 
 ## Applications
 - Street lighting on roads and highways
