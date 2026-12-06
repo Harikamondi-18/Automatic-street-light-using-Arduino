@@ -22,7 +22,7 @@ Street lights are often left ON during the day, which wastes electricity. This p
 - Tinkercad Circuit: [Click here to view](https://www.tinkercad.com/things/hCyH45xsQOZ-automatic-street-light-using-ldr)
 
 ## Circuit Diagram / Screenshots
-![Circuit]image_2026-12-06_185042298.png
+![Circuit](image_2026-12-06_185042298.png)
 
 ## Code
 The Arduino code is in `street_light.ino`.
